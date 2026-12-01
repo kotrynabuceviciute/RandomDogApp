@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">Api_atvaizdavimas</string>
-    <string name="loading_data">Loading data...</string>
-    <string name="data_loaded">Data loaded: </string>
+    <string name="loading_data">Kraunasi...</string>
+    <string name="data_loaded">Užkrauta: </string>
 </resources>
